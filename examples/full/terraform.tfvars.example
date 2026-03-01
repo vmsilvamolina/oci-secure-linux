@@ -1,0 +1,23 @@
+# Copy to terraform.tfvars — NEVER commit this file to version control
+
+tenancy_ocid     = "ocid1.tenancy.oc1..aaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxxx"
+user_ocid        = "ocid1.user.oc1..aaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxxx"
+fingerprint      = "xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx:xx"
+private_key_path = "~/.oci/oci_api_key.pem"
+region           = "us-ashburn-1"
+
+compartment_id    = "ocid1.compartment.oc1..aaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxxx"
+vcn_id            = "ocid1.vcn.oc1.iad.aaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxxx"
+private_subnet_id = "ocid1.subnet.oc1.iad.aaaaaaaxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+bastion_subnet_cidr   = "10.0.0.0/28"
+db_subnet_cidr        = "10.0.2.0/24"
+
+ssh_public_key = "ssh-rsa AAAAB3NzaC1yc2E..."
+
+# Restrict to your VPN/office CIDR — never use 0.0.0.0/0
+bastion_allowed_cidrs = ["203.0.113.0/24"]
+
+instance_shape      = "VM.Standard.E4.Flex"
+instance_ocpus      = 1
+instance_memory_gbs = 8
